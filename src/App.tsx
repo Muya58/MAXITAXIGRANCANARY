@@ -456,11 +456,11 @@ export default function App() {
             <div className="flex items-center gap-8 pt-8 border-t border-white/5">
               <div className="flex items-center gap-3">
                 <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse shadow-[0_0_10px_#10B981]" />
-                <span className="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Telegram Sync</span>
+                <span className="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Confirmación Inmediata</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse shadow-[0_0_10px_#10B981]" />
-                <span className="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Backup Sheets</span>
+                <span className="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Precio Cerrado</span>
               </div>
             </div>
           </motion.div>
@@ -1085,10 +1085,10 @@ export default function App() {
             <div className="space-y-6">
               <h5 className="text-white border-l-2 border-brand pl-4">LEGAL</h5>
               <ul className="space-y-4">
-                <li><a href="#" className="hover:text-brand transition-colors">AVISO LEGAL</a></li>
-                <li><a href="#" className="hover:text-brand transition-colors">PRIVACIDAD</a></li>
-                <li><a href="#" className="hover:text-brand transition-colors">TÉRMINOS</a></li>
-                <li><a href="#" className="hover:text-brand transition-colors">COOKIES</a></li>
+                <li><a href="/aviso-legal/" className="hover:text-brand transition-colors">AVISO LEGAL</a></li>
+                <li><a href="/politica-privacidad/" className="hover:text-brand transition-colors">PRIVACIDAD</a></li>
+                <li><a href="/terminos/" className="hover:text-brand transition-colors">TÉRMINOS</a></li>
+                <li><a href="/politica-cookies/" className="hover:text-brand transition-colors">COOKIES</a></li>
               </ul>
             </div>
           </div>

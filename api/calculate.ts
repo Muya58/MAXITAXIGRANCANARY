@@ -1,32 +1,49 @@
 const LOCATIONS = [
-  { name: "Aeropuerto Gran Canaria (LPA)", keywords: ["aeropuerto", "lpa", "airport", "aeropuerto gran canaria"], lat: 27.9319, lng: -15.3866 },
-  { name: "Las Palmas - Centro", keywords: ["las palmas", "capital", "triana", "vegueta", "ciudad jardin", "parque santa catalina", "santa catalina"], lat: 28.1100, lng: -15.4150 },
+  { name: "Aeropuerto Gran Canaria (LPA)", keywords: ["aeropuerto", "lpa", "airport", "aeropuerto gran canaria", "gran canaria airport"], lat: 27.9319, lng: -15.3866 },
+  { name: "Las Palmas - Centro", keywords: ["las palmas", "capital", "triana", "vegueta", "ciudad jardin", "parque santa catalina", "santa catalina", "las palmas de gran canaria"], lat: 28.1100, lng: -15.4150 },
   { name: "Las Palmas - Las Canteras", keywords: ["canteras", "alcaravaneras"], lat: 28.1375, lng: -15.4497 },
-  { name: "Maspalomas", keywords: ["maspalomas", "faro de maspalomas"], lat: 27.7611, lng: -15.5861 },
-  { name: "Playa del Ingles", keywords: ["playa del ingles", "inglés", "ingles"], lat: 27.7572, lng: -15.5697 },
-  { name: "Meloneras", keywords: ["meloneras"], lat: 27.7422, lng: -15.5936 },
-  { name: "San Agustin", keywords: ["san agustin", "san agustín"], lat: 27.7736, lng: -15.5414 },
-  { name: "Puerto Rico", keywords: ["puerto rico"], lat: 27.7869, lng: -15.7094 },
+  { name: "Maspalomas", keywords: ["maspalomas", "faro de maspalomas", "riu gran canaria", "lopesan baobab", "lopesan costa", "holiday world", "kasbah", "dunas de maspalomas"], lat: 27.7611, lng: -15.5861 },
+  { name: "Playa del Ingles", keywords: ["playa del ingles", "inglés", "ingles", "yumbo", "riu palace maspalomas", "hotel riu palace", "playa ingles"], lat: 27.7572, lng: -15.5697 },
+  { name: "Meloneras", keywords: ["meloneras", "h10 meloneras", "h10 playa meloneras", "riu palace meloneras", "lopesan villa del conde", "seaside palm beach", "seaside grand hotel"], lat: 27.7422, lng: -15.5936 },
+  { name: "San Agustin", keywords: ["san agustin", "san agustín", "gloria palace", "gloria palace royal"], lat: 27.7736, lng: -15.5414 },
+  { name: "Puerto Rico", keywords: ["puerto rico", "servatur", "servatur puerto azul", "amadores", "puerto rico beach", "daniel ladero", "puerto rico de gran canaria"], lat: 27.7869, lng: -15.7094 },
   { name: "Arguineguin", keywords: ["arguineguin", "arguineguín"], lat: 27.7608, lng: -15.6831 },
-  { name: "Puerto de Mogan", keywords: ["puerto de mogan", "puerto mogan", "puerto de mogán"], lat: 27.8083, lng: -15.7428 },
-  { name: "Mogan", keywords: ["mogan", "mogán"], lat: 27.9000, lng: -15.7253 },
+  { name: "Puerto de Mogan", keywords: ["puerto de mogan", "puerto mogan", "puerto de mogán", "princess mogan", "princess mogán", "mogan beach club", "puerto de mogan beach"], lat: 27.8083, lng: -15.7428 },
+  { name: "Mogan", keywords: ["mogan valle", "valle de mogan"], lat: 27.9000, lng: -15.7253 },
   { name: "Taurito", keywords: ["taurito"], lat: 27.8194, lng: -15.7261 },
-  { name: "Amadores", keywords: ["amadores"], lat: 27.7906, lng: -15.7228 },
   { name: "Telde", keywords: ["telde"], lat: 27.9933, lng: -15.4167 },
   { name: "Aguimes", keywords: ["aguimes", "agüimes"], lat: 27.9058, lng: -15.4469 },
   { name: "Vecindario", keywords: ["vecindario", "el doctoral"], lat: 27.8667, lng: -15.4167 },
   { name: "Ingenio", keywords: ["ingenio"], lat: 27.9228, lng: -15.4397 },
   { name: "Santa Lucia de Tirajana", keywords: ["santa lucia", "santa lucía"], lat: 27.9200, lng: -15.5300 },
   { name: "San Bartolome de Tirajana", keywords: ["san bartolome", "san bartolomé"], lat: 27.8667, lng: -15.5694 },
-  { name: "Agaete", keywords: ["agaete"], lat: 28.0997, lng: -15.7014 },
-  { name: "Puerto de las Nieves", keywords: ["puerto de las nieves", "nieves"], lat: 28.0914, lng: -15.7075 },
-  { name: "Arucas", keywords: ["arucas"], lat: 28.1281, lng: -15.5222 },
+  { name: "Agaete", keywords: ["agaete", "agaete valley", "valle de agaete"], lat: 28.0997, lng: -15.7014 },
+  { name: "Puerto de las Nieves", keywords: ["puerto de las nieves", "nieves", "ferry agaete", "fred olsen", "fred. olsen"], lat: 28.0914, lng: -15.7075 },
+  { name: "Arucas", keywords: ["arucas", "rum museum", "museo ron arucas"], lat: 28.1281, lng: -15.5222 },
   { name: "Galdar", keywords: ["galdar", "gáldar"], lat: 28.1456, lng: -15.6528 },
   { name: "Guia", keywords: ["guia", "guía", "santa maria de guia"], lat: 28.1306, lng: -15.6369 },
   { name: "Teror", keywords: ["teror"], lat: 28.0577, lng: -15.5494 },
   { name: "Cruz de Tejeda", keywords: ["tejeda", "cruz de tejeda"], lat: 27.9781, lng: -15.5978 },
   { name: "Moya", keywords: ["moya"], lat: 28.1083, lng: -15.5889 },
 ];
+
+// Official operator-confirmed fixed prices for airport routes (€ minimum)
+const AIRPORT_FIXED_PRICES: Record<string, number> = {
+  "las palmas - centro":      48,
+  "las palmas - las canteras": 48,
+  "arucas":                   50,
+  "playa del ingles":         45,
+  "maspalomas":               50,
+  "meloneras":                55,
+  "san agustin":              47,
+  "puerto rico":              70,
+  "agaete":                   70,
+  "puerto de las nieves":     70,
+  "puerto de mogan":          83,
+  "arguineguin":              60,
+  "taurito":                  72,
+  "amadores":                 68,
+};
 
 // Real road distances (km) between key location pairs.
 // Keys are alphabetically sorted names joined by "|" — direction doesn't matter.
@@ -109,39 +126,35 @@ function findLocation(text: string) {
   ) || null;
 }
 
-export default function handler(req: any, res: any) {
+async function getGoogleMapsRoute(origin: string, destination: string): Promise<{ km: number; mins: number } | null> {
+  const apiKey = process.env.GOOGLE_MAPS_API_KEY;
+  if (!apiKey) return null;
+
+  try {
+    // departure_time=now + traffic_model=best_guess → ruta más rápida con tráfico real
+    const url = `https://maps.googleapis.com/maps/api/distancematrix/json?origins=${encodeURIComponent(origin + ", Gran Canaria, Spain")}&destinations=${encodeURIComponent(destination + ", Gran Canaria, Spain")}&mode=driving&departure_time=now&traffic_model=best_guess&language=es&key=${apiKey}`;
+    const response = await fetch(url);
+    const data = await response.json();
+    const element = data?.rows?.[0]?.elements?.[0];
+    if (element?.status === "OK") {
+      // duration_in_traffic is the real traffic-adjusted time, falls back to duration
+      const durationSecs = (element.duration_in_traffic ?? element.duration)?.value ?? 0;
+      return {
+        km: Math.round(element.distance.value / 1000),
+        mins: Math.round(durationSecs / 60),
+      };
+    }
+  } catch (_) {}
+  return null;
+}
+
+export default async function handler(req: any, res: any) {
   if (req.method !== "POST") return res.status(405).end();
 
   const { pickupAddress, destinationAddress, dateTime } = req.body;
 
   const fromLoc = findLocation(pickupAddress);
   const toLoc = findLocation(destinationAddress);
-
-  let distance: number;
-  let duration: number;
-
-  if (fromLoc && toLoc) {
-    if (fromLoc.name === toLoc.name) {
-      distance = 5;
-      duration = 10;
-    } else {
-      const key = routeKey(fromLoc.name, toLoc.name);
-      const known = ROAD_KM[key];
-      if (known) {
-        distance = known.km;
-        duration = known.mins;
-      } else {
-        // Fallback: Haversine × 1.7 (Gran Canaria roads are very winding)
-        const straightKm = haversineKm(fromLoc.lat, fromLoc.lng, toLoc.lat, toLoc.lng);
-        distance = Math.max(5, Math.round(straightKm * 1.7));
-        duration = Math.round((distance / 50) * 60 + 8);
-      }
-    }
-  } else {
-    // Destino no reconocido — estimación media de ruta turística en Gran Canaria
-    distance = 55;
-    duration = 42;
-  }
 
   // Night tariff: 22:00 to 06:00
   let isNight = false;
@@ -150,28 +163,59 @@ export default function handler(req: any, res: any) {
     if (hour >= 22 || hour < 6) isNight = true;
   }
 
-  // MaxiTaxi Gran Canaria rates (calibrated to real market prices)
-  const BASE_FARE = 5.0;
-  const ratePerKm = isNight ? 1.15 : 0.93;
-
-  let price = BASE_FARE + distance * ratePerKm;
-
-  // Airport supplement
-  const isAirportRoute =
-    fromLoc?.name.includes("Aeropuerto") ||
-    toLoc?.name.includes("Aeropuerto") ||
+  // Detect airport route
+  const isAirportFrom = fromLoc?.name.includes("Aeropuerto") ||
     normalize(pickupAddress || "").includes("aeropuerto") ||
+    (pickupAddress || "").toUpperCase().includes("LPA");
+  const isAirportTo = toLoc?.name.includes("Aeropuerto") ||
     normalize(destinationAddress || "").includes("aeropuerto") ||
-    (pickupAddress || "").toUpperCase().includes("LPA") ||
     (destinationAddress || "").toUpperCase().includes("LPA");
-  if (isAirportRoute) price += 2.10;
+  const isAirportRoute = isAirportFrom || isAirportTo;
 
-  const finalPrice = Math.round(price);
+  // Try Google Maps for real road distance/duration
+  let gmapsRoute: { km: number; mins: number } | null = null;
+  if (fromLoc || toLoc) {
+    gmapsRoute = await getGoogleMapsRoute(pickupAddress, destinationAddress);
+  }
+
+  // Fallback: lookup table or haversine
+  function getTableRoute(): { km: number; mins: number } {
+    if (fromLoc && toLoc) {
+      if (fromLoc.name === toLoc.name) return { km: 5, mins: 10 };
+      const key = routeKey(fromLoc.name, toLoc.name);
+      const known = ROAD_KM[key];
+      if (known) return known;
+      const straightKm = haversineKm(fromLoc.lat, fromLoc.lng, toLoc.lat, toLoc.lng);
+      return { km: Math.max(5, Math.round(straightKm * 1.7)), mins: Math.round((Math.max(5, Math.round(straightKm * 1.7)) / 50) * 60 + 8) };
+    }
+    return { km: 55, mins: 42 };
+  }
+
+  const route = gmapsRoute ?? getTableRoute();
+
+  // PRICING — official operator prices for airport routes
+  const otherLoc = isAirportFrom ? toLoc : (isAirportTo ? fromLoc : null);
+  const fixedKey = otherLoc?.name.toLowerCase();
+  const fixedBasePrice = fixedKey ? AIRPORT_FIXED_PRICES[fixedKey] : undefined;
+
+  let finalPrice: number;
+
+  if (isAirportRoute && fixedBasePrice !== undefined) {
+    // Official price + night supplement
+    finalPrice = fixedBasePrice + (isNight ? 5 : 0);
+  } else {
+    // Formula for non-airport routes (inter-resort, local, etc.)
+    const BASE_FARE = 5.0;
+    const ratePerKm = isNight ? 1.15 : 0.93;
+    let price = BASE_FARE + route.km * ratePerKm;
+    if (isAirportRoute) price += 2.10;
+    finalPrice = Math.round(price);
+  }
 
   res.status(200).json({
     totalPrice: finalPrice.toString(),
-    distanceKm: distance.toString(),
-    durationMins: duration.toString(),
+    distanceKm: route.km.toString(),
+    durationMins: route.mins.toString(),
     isEstimate: !fromLoc || !toLoc,
   });
 }
