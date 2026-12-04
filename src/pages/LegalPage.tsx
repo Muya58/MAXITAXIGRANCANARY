@@ -19,6 +19,7 @@ const PAGES: Record<LegalType, { title: string; h1: string; content: React.React
         <p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSICE), se informa:</p>
         <ul>
           <li><strong>Titular:</strong> Aridany Santana Abdallah</li>
+          <li><strong>NIF:</strong> 44319687K</li>
           <li><strong>Nombre comercial:</strong> MaxiTaxi Gran Canaria</li>
           <li><strong>Condición:</strong> Autónomo</li>
           <li><strong>Actividad:</strong> Servicio de transfer y taxi — vehículo de 8 plazas</li>
