@@ -155,6 +155,17 @@ function buildHomepageHead(): string {
         areaServed: { '@type': 'State', name: 'Las Palmas', containedInPlace: { '@type': 'Country', name: 'Spain' } },
         description: 'Taxi 8 plazas al aeropuerto de Gran Canaria. Precio fijo, 24h, monitorización de vuelos.',
       },
+      {
+        '@type': 'FAQPage',
+        mainEntity: [
+          { '@type': 'Question', name: '¿Cuánto cuesta un taxi del aeropuerto de Gran Canaria?', acceptedAnswer: { '@type': 'Answer', text: 'Los precios fijos de MaxiTaxi empiezan en €45 hasta Playa del Inglés y llegan a €83 hasta Puerto de Mogán. El precio es por vehículo (hasta 8 pasajeros), no por persona. Se acuerda antes del viaje — sin taxímetro.' } },
+          { '@type': 'Question', name: '¿Es mejor reservar un transfer que coger un taxi en el aeropuerto?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Las colas de taxis en el aeropuerto pueden ser largas tras vuelos concurridos. Con un MaxiTaxi reservado, el conductor te espera en llegadas con un cartel con tu nombre — sin colas ni espera.' } },
+          { '@type': 'Question', name: '¿Funciona MaxiTaxi de noche?', acceptedAnswer: { '@type': 'Answer', text: 'Sí, 24 horas al día, 365 días al año. Los traslados nocturnos (22:00–06:00) llevan un pequeño suplemento de €5. No hay cargos adicionales por retrasos de vuelo.' } },
+          { '@type': 'Question', name: '¿Caben 8 personas con todo el equipaje?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Nuestras furgonetas de 8 plazas tienen amplio espacio de maletero. Maletas grandes, sillitas de bebé, tablas de surf y palos de golf van incluidos sin cargo extra.' } },
+          { '@type': 'Question', name: '¿Cómo se reserva un transfer al aeropuerto de Gran Canaria?', acceptedAnswer: { '@type': 'Answer', text: 'La forma más rápida es por WhatsApp al +34 619 735 892. Envía tu número de vuelo, fecha de llegada, número de pasajeros y destino. Confirmamos en minutos.' } },
+          { '@type': 'Question', name: '¿Monitorizáis el vuelo si hay retraso?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Monitorizamos tu número de vuelo en tiempo real y ajustamos la hora de recogida automáticamente si hay retraso. No cobramos extra por retrasos de vuelo.' } },
+        ],
+      },
     ],
   };
 
@@ -184,7 +195,7 @@ function buildTransferGuideHead(): string {
         description: 'Complete guide to Gran Canaria Airport (LPA) transfers — prices, distances, journey times and tips for arriving travellers.',
         url: canonical,
         datePublished: '2026-09-01',
-        dateModified: '2026-09-28',
+        dateModified: '2026-12-04',
         author: { '@type': 'Organization', name: 'MaxiTaxi Gran Canaria' },
         publisher: { '@type': 'Organization', name: 'MaxiTaxi Gran Canaria', url: 'https://www.maxitaxigrancanary.com' },
         image: 'https://www.maxitaxigrancanary.com/maspalomas.jpg',
