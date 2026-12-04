@@ -131,16 +131,28 @@ async function getGoogleMapsRoute(origin: string, destination: string): Promise<
   if (!apiKey) return null;
 
   try {
-    // departure_time=now + traffic_model=best_guess → ruta más rápida con tráfico real
-    const url = `https://maps.googleapis.com/maps/api/distancematrix/json?origins=${encodeURIComponent(origin + ", Gran Canaria, Spain")}&destinations=${encodeURIComponent(destination + ", Gran Canaria, Spain")}&mode=driving&departure_time=now&traffic_model=best_guess&language=es&key=${apiKey}`;
-    const response = await fetch(url);
+    // Routes API (sucesor de Distance Matrix) — ruta más rápida con tráfico real
+    const response = await fetch("https://routes.googleapis.com/directions/v2:computeRoutes", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "X-Goog-Api-Key": apiKey,
+        "X-Goog-FieldMask": "routes.duration,routes.distanceMeters",
+      },
+      body: JSON.stringify({
+        origin: { address: origin + ", Gran Canaria, Spain" },
+        destination: { address: destination + ", Gran Canaria, Spain" },
+        travelMode: "DRIVE",
+        routingPreference: "TRAFFIC_AWARE",
+        languageCode: "es",
+      }),
+    });
     const data = await response.json();
-    const element = data?.rows?.[0]?.elements?.[0];
-    if (element?.status === "OK") {
-      // duration_in_traffic is the real traffic-adjusted time, falls back to duration
-      const durationSecs = (element.duration_in_traffic ?? element.duration)?.value ?? 0;
+    const route = data?.routes?.[0];
+    if (route?.distanceMeters) {
+      const durationSecs = parseInt(route.duration?.replace("s", "") ?? "0", 10);
       return {
-        km: Math.round(element.distance.value / 1000),
+        km: Math.round(route.distanceMeters / 1000),
         mins: Math.round(durationSecs / 60),
       };
     }
