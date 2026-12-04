@@ -226,7 +226,7 @@ function buildTransferGuideHead(): string {
     <meta name="description" content="Complete guide to Gran Canaria Airport (LPA) transfers. Fixed prices from €35, 8-seater taxis, all resorts covered. Maspalomas, Puerto Rico, Las Palmas & more. Book via WhatsApp." />
     <link rel="canonical" href="${canonical}" />
     <link rel="alternate" hreflang="en" href="${canonical}" />
-    <link rel="alternate" hreflang="x-default" href="${canonical}" />
+    <link rel="alternate" hreflang="x-default" href="https://www.maxitaxigrancanary.com/" />
     <meta property="og:title" content="Gran Canaria Airport Transfer Guide 2026 | MaxiTaxi" />
     <meta property="og:description" content="Fixed prices, 8-seater taxis, flight monitoring. The complete guide to getting from Gran Canaria Airport to any resort." />
     <meta property="og:url" content="${canonical}" />
@@ -343,7 +343,7 @@ function buildPricesPageHead(): string {
     <meta name="description" content="Gran Canaria airport taxi prices 2026. Fixed rates from €45 (Playa del Inglés) to €83 (Mogán). 8-seater, all luggage included, 24/7. No meters, no surprises." />
     <link rel="canonical" href="${canonical}" />
     <link rel="alternate" hreflang="en" href="${canonical}" />
-    <link rel="alternate" hreflang="x-default" href="${canonical}" />
+    <link rel="alternate" hreflang="x-default" href="https://www.maxitaxigrancanary.com/" />
     <meta property="og:title" content="Gran Canaria Airport Taxi Prices 2026 | MaxiTaxi" />
     <meta property="og:description" content="Fixed airport taxi prices. Las Palmas €48–50, Maspalomas €50–55, Puerto Rico €70–75, Mogán €83–88. Up to 8 passengers, same price." />
     <meta property="og:url" content="${canonical}" />
