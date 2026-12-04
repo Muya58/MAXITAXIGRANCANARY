@@ -22,6 +22,11 @@
     { "source": "/en/8-seater-taxi", "destination": "/en/8-seater-taxi/", "statusCode": 301 },
     { "source": "/en/prices", "destination": "/en/prices/", "statusCode": 301 },
 
+    { "source": "/aviso-legal", "destination": "/aviso-legal/", "statusCode": 301 },
+    { "source": "/politica-privacidad", "destination": "/politica-privacidad/", "statusCode": 301 },
+    { "source": "/terminos", "destination": "/terminos/", "statusCode": 301 },
+    { "source": "/politica-cookies", "destination": "/politica-cookies/", "statusCode": 301 },
+
     { "source": "/home", "destination": "/", "statusCode": 301 },
     { "source": "/about", "destination": "/#servicios", "statusCode": 301 },
     { "source": "/contact", "destination": "/#reserva", "statusCode": 301 },

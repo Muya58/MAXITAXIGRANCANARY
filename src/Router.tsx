@@ -6,6 +6,7 @@ import TransferGuidePage from './pages/TransferGuidePage';
 import GroupTransferPage from './pages/GroupTransferPage';
 import EnGroupTransferPage from './pages/EnGroupTransferPage';
 import PricesPage from './pages/PricesPage';
+import LegalPage from './pages/LegalPage';
 import { getDestinationByPath } from './data/destinations';
 
 interface Props {
@@ -15,6 +16,11 @@ interface Props {
 export default function Router({ url }: Props) {
   const pathname = url ?? (typeof window !== 'undefined' ? window.location.pathname : '/');
   const cleanPath = pathname.replace(/\/$/, '');
+
+  if (cleanPath === '/aviso-legal') return <LegalPage type="aviso-legal" />;
+  if (cleanPath === '/politica-privacidad') return <LegalPage type="privacidad" />;
+  if (cleanPath === '/terminos') return <LegalPage type="terminos" />;
+  if (cleanPath === '/politica-cookies') return <LegalPage type="cookies" />;
 
   if (cleanPath === '/en/airport-transfer-guide') {
     return <TransferGuidePage />;

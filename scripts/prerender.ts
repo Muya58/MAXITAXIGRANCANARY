@@ -463,6 +463,30 @@ async function prerender() {
         head: buildPricesPageHead(),
         lang: 'en',
       },
+      {
+        url: '/aviso-legal',
+        outPath: 'dist/aviso-legal/index.html',
+        head: `<title>Aviso Legal | MaxiTaxi Gran Canaria</title><meta name="description" content="Aviso legal y datos identificativos del servicio de transfer MaxiTaxi Gran Canaria." /><link rel="canonical" href="https://www.maxitaxigrancanary.com/aviso-legal/" /><meta name="robots" content="noindex" />`,
+        lang: 'es',
+      },
+      {
+        url: '/politica-privacidad',
+        outPath: 'dist/politica-privacidad/index.html',
+        head: `<title>Política de Privacidad | MaxiTaxi Gran Canaria</title><meta name="description" content="Política de privacidad y protección de datos de MaxiTaxi Gran Canaria conforme al RGPD." /><link rel="canonical" href="https://www.maxitaxigrancanary.com/politica-privacidad/" /><meta name="robots" content="noindex" />`,
+        lang: 'es',
+      },
+      {
+        url: '/terminos',
+        outPath: 'dist/terminos/index.html',
+        head: `<title>Términos y Condiciones | MaxiTaxi Gran Canaria</title><meta name="description" content="Términos y condiciones del servicio de transfer MaxiTaxi Gran Canaria." /><link rel="canonical" href="https://www.maxitaxigrancanary.com/terminos/" /><meta name="robots" content="noindex" />`,
+        lang: 'es',
+      },
+      {
+        url: '/politica-cookies',
+        outPath: 'dist/politica-cookies/index.html',
+        head: `<title>Política de Cookies | MaxiTaxi Gran Canaria</title><meta name="description" content="Información sobre el uso de cookies en el sitio web de MaxiTaxi Gran Canaria." /><link rel="canonical" href="https://www.maxitaxigrancanary.com/politica-cookies/" /><meta name="robots" content="noindex" />`,
+        lang: 'es',
+      },
     ];
 
     for (const { url, outPath, head, lang } of routes) {
