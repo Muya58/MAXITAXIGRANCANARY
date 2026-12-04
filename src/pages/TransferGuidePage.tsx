@@ -105,7 +105,7 @@ export default function TransferGuidePage() {
         <meta name="description" content="Complete guide to Gran Canaria Airport (LPA) transfers. Fixed prices from €35, 8-seater taxis, all resorts covered. Maspalomas, Puerto Rico, Las Palmas & more. Book via WhatsApp." />
         <link rel="canonical" href={CANONICAL} />
         <link rel="alternate" hrefLang="en" href={CANONICAL} />
-        <link rel="alternate" hrefLang="x-default" href={CANONICAL} />
+        <link rel="alternate" hrefLang="x-default" href="https://www.maxitaxigrancanary.com/" />
         <meta property="og:title" content="Gran Canaria Airport Transfer Guide 2026 | MaxiTaxi" />
         <meta property="og:description" content="Fixed prices, 8-seater taxis, flight monitoring. The complete guide to getting from Gran Canaria Airport to any resort." />
         <meta property="og:url" content={CANONICAL} />
