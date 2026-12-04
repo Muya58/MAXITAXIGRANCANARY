@@ -18,7 +18,9 @@ const PAGES: Record<LegalType, { title: string; h1: string; content: React.React
         <h2>Datos del titular</h2>
         <p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSICE), se informa:</p>
         <ul>
-          <li><strong>Denominación:</strong> MaxiTaxi Gran Canaria</li>
+          <li><strong>Titular:</strong> Aridany Santana Abdallah</li>
+          <li><strong>Nombre comercial:</strong> MaxiTaxi Gran Canaria</li>
+          <li><strong>Condición:</strong> Autónomo</li>
           <li><strong>Actividad:</strong> Servicio de transfer y taxi — vehículo de 8 plazas</li>
           <li><strong>Ámbito geográfico:</strong> Gran Canaria, Islas Canarias, España</li>
           <li><strong>Teléfono / WhatsApp:</strong> +34 619 735 892</li>
@@ -52,7 +54,9 @@ const PAGES: Record<LegalType, { title: string; h1: string; content: React.React
 
         <h2>Responsable del tratamiento</h2>
         <ul>
-          <li><strong>Nombre:</strong> MaxiTaxi Gran Canaria</li>
+          <li><strong>Nombre:</strong> Aridany Santana Abdallah</li>
+          <li><strong>Nombre comercial:</strong> MaxiTaxi Gran Canaria</li>
+          <li><strong>Condición:</strong> Autónomo</li>
           <li><strong>Contacto:</strong> +34 619 735 892 (WhatsApp)</li>
         </ul>
 
