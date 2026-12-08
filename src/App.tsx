@@ -251,9 +251,10 @@ export default function App() {
               paymentAccepted: 'Cash, Credit Card',
               address: {
                 '@type': 'PostalAddress',
+                streetAddress: 'Gran Canaria',
                 addressLocality: 'Las Palmas de Gran Canaria',
                 addressRegion: 'Las Palmas',
-                postalCode: '35000',
+                postalCode: '35001',
                 addressCountry: 'ES',
               },
               geo: {
