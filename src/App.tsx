@@ -860,7 +860,7 @@ export default function App() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            [
+            {[
               {
                 name: "Shane Fitzgerald",
                 location: "Ireland",

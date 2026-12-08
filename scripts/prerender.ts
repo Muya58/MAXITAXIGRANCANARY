@@ -8,8 +8,10 @@ const toAbsolute = (p: string) => path.resolve(__dirname, '..', p);
 
 const BUSINESS_ADDRESS = {
   '@type': 'PostalAddress',
+  streetAddress: 'Gran Canaria',
   addressLocality: 'Las Palmas de Gran Canaria',
   addressRegion: 'Las Palmas',
+  postalCode: '35001',
   addressCountry: 'ES',
 };
 
