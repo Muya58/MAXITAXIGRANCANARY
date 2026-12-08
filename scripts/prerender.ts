@@ -154,6 +154,14 @@ function buildHomepageHead(): string {
         aggregateRating: { '@type': 'AggregateRating', ratingValue: 4.9, reviewCount: 500, bestRating: 5, worstRating: 1 },
         areaServed: { '@type': 'State', name: 'Las Palmas', containedInPlace: { '@type': 'Country', name: 'Spain' } },
         description: 'Taxi 8 plazas al aeropuerto de Gran Canaria. Precio fijo, 24h, monitorización de vuelos.',
+        review: [
+          { '@type': 'Review', author: { '@type': 'Person', name: 'Shane Fitzgerald' }, reviewRating: { '@type': 'Rating', ratingValue: 5, bestRating: 5 }, reviewBody: 'Great communication and very friendly. Excellent service and arrived on time to bring us to the Airport. Highly recommend.', datePublished: '2026-11-17' },
+          { '@type': 'Review', author: { '@type': 'Person', name: 'Daniel Lorenzo Santana' }, reviewRating: { '@type': 'Rating', ratingValue: 5, bestRating: 5 }, reviewBody: 'Excelente el trato, conducción perfecta, vehículo en perfecto estado. Recomendable este servicio, muchas gracias por el trato y por hacerte el viaje más ameno.', datePublished: '2026-11-24' },
+          { '@type': 'Review', author: { '@type': 'Person', name: 'Rachael Ellis' }, reviewRating: { '@type': 'Rating', ratingValue: 5, bestRating: 5 }, reviewBody: 'Very friendly and professional. Kept in contact and made our transfer to the hotel very smooth and easy. Will book again when we return!', datePublished: '2026-12-02' },
+          { '@type': 'Review', author: { '@type': 'Person', name: 'Phil Nicolai Greet' }, reviewRating: { '@type': 'Rating', ratingValue: 5, bestRating: 5 }, reviewBody: 'Requested taxi transfer via WhatsApp. Punctual and very friendly. Speaks English. Would use again.', datePublished: '2026-11-24' },
+          { '@type': 'Review', author: { '@type': 'Person', name: 'Belen Bueno' }, reviewRating: { '@type': 'Rating', ratingValue: 5, bestRating: 5 }, reviewBody: 'El contacto y la organización han sido perfectos. El taxi ha sido puntual, nos ha recogido juntas al lado del apartamento donde estábamos alojadas.', datePublished: '2026-11-17' },
+          { '@type': 'Review', author: { '@type': 'Person', name: 'GAT Bookings' }, reviewRating: { '@type': 'Rating', ratingValue: 5, bestRating: 5 }, reviewBody: 'On time great service nice car lovely driver excellent.', datePublished: '2026-11-08' },
+        ],
       },
       {
         '@type': 'FAQPage',

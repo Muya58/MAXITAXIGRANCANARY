@@ -860,23 +860,23 @@ export default function App() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            {[
+            [
               {
-                name: "Mark Thompson",
+                name: "Shane Fitzgerald",
+                location: "Ireland",
+                text: "Great communication and very friendly. Excellent service and arrived on time to bring us to the Airport. Highly recommend.",
+                rating: 5
+              },
+              {
+                name: "Daniel Lorenzo Santana",
+                location: "Gran Canaria, España",
+                text: "Excelente el trato, conducción perfecta, vehículo en perfecto estado. Recomendable este servicio, muchas gracias por el trato y por hacerte el viaje más ameno.",
+                rating: 5
+              },
+              {
+                name: "Rachael Ellis",
                 location: "United Kingdom",
-                text: "Excellent service! We were a group of 7 with lots of luggage. The 8-seater van was perfect, very clean and the driver was professional. Highly recommended for families.",
-                rating: 5
-              },
-              {
-                name: "Carmen Suárez",
-                location: "Madrid, España",
-                text: "Puntualidad de 10. Reservamos por WhatsApp y nos contestaron al instante. El coche nos esperaba en el aeropuerto con un cartel. Un servicio de taxi impecable en Gran Canaria.",
-                rating: 5
-              },
-              {
-                name: "Hans Gerhardt",
-                location: "Germany",
-                text: "Sehr zuverlässiger Service. Der Fahrer war pünktlich und freundlich. Die Fahrt nach Maspalomas war sehr angenehm. Wir werden diesen Service beim nächsten Mal wieder nutzen.",
+                text: "Very friendly and professional. Kept in contact and made our transfer to the hotel very smooth and easy. Will book again when we return!",
                 rating: 5
               }
             ].map((review, i) => (
